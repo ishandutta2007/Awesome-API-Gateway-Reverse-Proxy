@@ -171,6 +171,12 @@ The following curated open-source projects are sorted by **GitHub_Stars_Count (d
 * 🛠️ **Key Capabilities**: Supports both traditional request-response APIs (REST, SOAP, GraphQL) and real-time streaming protocols (Kafka, MQTT, WebSockets). Offers policy studio UI, developer portal, and analytics.
 * 🎯 **Best For**: Hybrid architectures requiring unified governance across RESTful APIs and event-driven message brokers.
 
+### 19. [ai-panel](https://github.com/ai-dashboad/ai-panel) [![GitHub_Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)
+* 📜 **License**: MIT | 💻 **Primary Language**: Go / React
+* 🏛️ **Architecture**: Self-hosted AI API gateway and token relay with a React admin console.
+* 🛠️ **Key Capabilities**: OpenAI and Anthropic compatibility with cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+* 🎯 **Best For**: Teams that want to self-host an OpenAI- and Anthropic-compatible gateway in front of multiple upstream model providers.
+
 ---
 
 ## ⚖️ Feature Comparison Matrix
